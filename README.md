@@ -4,9 +4,12 @@
 
 We forecast the 1-day 99% VaR of a 60/40 stock and bond portfolio with
 seven models and backtested them over 2,766 trading days (2015 to 2025).
-The breach count alone hides how models fail, and no model passed every
-test. Filtered historical simulation (FHS) did best on breach count,
-breach size and clustering, but it still failed the independence test.
+The breach count alone hides how models fail, so we also checked breach
+size, clustering and independence. The floor model came closest on breach
+count (25, against 27.66 expected). Filtered historical simulation (FHS)
+had the smallest breaches on average and the lowest share of clustered
+breaches (17.6%, against about 5% if breaches were independent). All seven
+models failed the independence test.
 
 ## Setup
 
